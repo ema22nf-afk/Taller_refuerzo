@@ -1,5 +1,6 @@
 function ListaTarjetas() {
   const estudiantes = ['Alejandro', 'Mariana', 'Carlos', 'Valentina'];
+
   return (
     <div style={{ marginTop: '20px' }}>
       <h2>Lista de Estudiantes</h2>
@@ -11,5 +12,8 @@ function ListaTarjetas() {
     </div>
   );
 }
+
 export default ListaTarjetas;
+
+
 

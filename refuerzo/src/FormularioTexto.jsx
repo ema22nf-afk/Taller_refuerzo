@@ -13,5 +13,6 @@ function FormularioTexto() {
       />
       <h3>Tu nombre es: {texto !== '' ? texto : '...'}</h3>
     </div>
-    );
+  );
 }
+export default FormularioTexto;
